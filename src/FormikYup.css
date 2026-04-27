@@ -1,0 +1,69 @@
+.form-task-wrap {
+  width: min(480px, 92%);
+  margin: 28px auto;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  text-align: left;
+}
+
+.form-task-title {
+  margin-bottom: 16px;
+  text-transform: capitalize;
+}
+
+.form-task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-task-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-task-form input,
+.form-task-form select {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 10px;
+  font: inherit;
+}
+
+.form-task-inline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-task-error {
+  color: #c62828;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  min-height: 18px;
+}
+
+.form-task-actions button {
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  padding: 8px 14px;
+  background: var(--accent-bg);
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+.form-task-actions button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.form-task-success {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: #e8f5e9;
+  color: #1b5e20;
+}
