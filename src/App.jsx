@@ -1,10 +1,4 @@
-import { Fragment } from "react";
 import "./App.css";
-import Counters from "./Counters";
-import { PictureFrame } from "./PictureFrame";
-import RefComp from "./RefComp";
-import FormComp from "./FormComp";
-import FormikYup from "./FormikYup";
 import Home from "./pages/Home";
 import Services from "./pages/Services";
 import Products from "./pages/Products";
@@ -14,6 +8,9 @@ import Setting from "./pages/Setting";
 import ProductDetails from "./pages/ProductDetails";
 import ProtectedPage from "./pages/ProtectedPage";
 import Login from "./pages/Login";
+import NotFound from "./pages/NotFound";
+import "./pages/pages.css";
+import Dashboard from "./pages/Dashboard";
 
 function App() {
   const router = createBrowserRouter([
@@ -30,15 +27,16 @@ function App() {
     { path: "/products/:id", element: <ProductDetails /> },
     {
       path: "/dashboard",
-      element: <Home />,
+      element: <Dashboard />,
       children: [
         { path: "profile", element: <Profile /> },
         { path: "setting", element: <Setting /> },
       ],
     },
+    { path: "*", element: <NotFound /> },
   ]);
   return (
-    <div style={{ marginTop: "4rem" }}>
+    <div className="app-shell">
       <RouterProvider router={router} />
     </div>
   );
